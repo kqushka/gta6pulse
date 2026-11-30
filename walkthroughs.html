@@ -276,6 +276,13 @@ body .lang-option.active{background:#075f70!important;color:#fff!important}
 <div class="sources"><a href="gta6-final-flush-stamina.html">Полный гайд RU ↗</a><a href="gta6-final-flush-stamina-en.html">English guide ↗</a></div>
 <p class="intro">Удобная стартовая точка — общественный туалет на Corsair Key. В Frank's Waffles приходи ночью; если маркер закрыт, попробуй другое время или продвинься по сюжету. Руководства расходятся по доступности за двух героев и по региональному названию очистной станции — подробные оговорки и источники собраны в отдельной статье.</p>
 </section>
+<section class="section" id="burg-meteorites">
+<div class="walk-section-kicker">COLLECTIBLES · UNDERWATER DISCOVERIES · LEONIDA KEYS</div>
+<h2>BURG: пять подводных баз, шесть метеоритов и сейф 80085</h2>
+<p class="intro">Начни с Facility 5 к востоку от Key Lento: компьютер открывает Locate Underwater Meteorite и даёт ориентир на Facility 1. Затем отправляйся к станции к западу от Mile Zero Air Station; не забудь отдельный фрагмент на дне под ней.</p>
+<div class="notice"><strong>Код сейфа Facility 1 — 80085.</strong> Пять станций учитываются как Underwater Discoveries, но сами метеориты не входят в чек-лист 100%. Нумерация отдельных объектов в некоторых guides различается — сверяй ориентиры на местности.</div>
+<div class="sources"><a href="gta6-burg-meteorites.html">Полный гайд RU ↗</a><a href="gta6-burg-meteorites-en.html">English guide ↗</a></div>
+</section>
 <section class="section" id="brets-target-decks">
 <div class="walk-section-kicker">CHAPTER 2 · JASON ONLY · HUNTING · 100%</div>
 <h2>Брет: все 15 Target Decks и охотничьи награды</h2>
@@ -572,7 +579,14 @@ body .lang-option.active{background:#075f70!important;color:#fff!important}
   document.documentElement.lang=current;
   document.title=current==='en'?(translations[originalPageTitle]||originalPageTitle):originalPageTitle;
   document.querySelectorAll('[placeholder],[aria-label],[title]').forEach(el=>['placeholder','aria-label','title'].forEach(attr=>{if(el.hasAttribute(attr)){const key='__gta_'+attr;if(el[key]===undefined)el[key]=el.getAttribute(attr);const original=el[key];el.setAttribute(attr,current==='en'?(translations[original]||original):original)}}));
-  const walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
+  Object.assign(translations, {
+"BURG: пять подводных баз, шесть метеоритов и сейф 80085":"BURG: five underwater bases, six meteorites and safe 80085",
+"Начни с Facility 5 к востоку от Key Lento: компьютер открывает Locate Underwater Meteorite и даёт ориентир на Facility 1. Затем отправляйся к станции к западу от Mile Zero Air Station; не забудь отдельный фрагмент на дне под ней.":"Start at Facility 5 east of Key Lento: its computer unlocks Locate Underwater Meteorite and points to Facility 1. Then travel to the station west of Mile Zero Air Station; remember the separate fragment on the seabed below it.",
+"Код сейфа Facility 1 — 80085.":"The Facility 1 safe code is 80085.",
+"Пять станций учитываются как Underwater Discoveries, но сами метеориты не входят в чек-лист 100%. Нумерация отдельных объектов в некоторых guides различается — сверяй ориентиры на местности.":"All five stations count as Underwater Discoveries, but the meteorites themselves are not on the 100% checklist. Some guides number individual locations differently, so use the geographic landmarks.",
+"Полный гайд RU ↗":"Full Russian guide ↗"
+});
+\n const walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
   let node;
   while(node=walker.nextNode()){
    if(!node.nodeValue.trim())continue;
